@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.exturing.exercise_compose"
+    namespace = "me.tommy.exercise_compose"
     compileSdk {
         version = release(36)
     }

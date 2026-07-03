@@ -1,4 +1,4 @@
-package com.exturing.exercise_compose.ui.theme
+package me.tommy.exercise_compose.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
